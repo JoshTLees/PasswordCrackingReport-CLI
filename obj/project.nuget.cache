@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "zCMaQSRysxM=",
+  "dgSpecHash": "NIlQ7G3sQA8=",
   "success": true,
   "projectFilePath": "C:\\Users\\JoshLees\\OneDrive - Illume\\Desktop\\tmp\\PasswordCrackingReport-CLI\\PasswordCrackingReport-CLI.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\JoshLees\\.nuget\\packages\\commandlineparser\\2.9.1\\commandlineparser.2.9.1.nupkg.sha512",
+    "C:\\Users\\JoshLees\\.nuget\\packages\\csvhelper\\33.1.0\\csvhelper.33.1.0.nupkg.sha512",
+    "C:\\Users\\JoshLees\\.nuget\\packages\\system.commandline\\2.0.0-beta7.25380.108\\system.commandline.2.0.0-beta7.25380.108.nupkg.sha512"
+  ],
   "logs": []
 }
